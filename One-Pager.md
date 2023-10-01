@@ -8,7 +8,6 @@
 | Contrôles | Clavier/Souris
 
 ## 3C : 
-
 ### Character : 
 Un bodyguard qui peut se déplacer de gauche à droite et avant arrière il est capable de sauter et de faire des charges de s’accroupir pour être plus furtif ou s’allonge il est capable d’utiliser divers armes à feu
 
@@ -19,7 +18,6 @@ Une caméra à la première personne, le joueur peut faire tourner la caméra av
 Décrivez ici les interactions entre la manette / clavier et le jeu. 
 
 ## Boucles de gameplay : 
-
 ### Long terme : 
 * **Objectif :** Protéger son VIP
 * **Challenge :** Bien gérer ses ressources
