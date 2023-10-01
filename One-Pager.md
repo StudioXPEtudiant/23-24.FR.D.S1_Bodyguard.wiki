@@ -1,5 +1,3 @@
-### Template de One Pager 
-
 ## Cadrage : 
 Nom du jeu
 Bodyguard
