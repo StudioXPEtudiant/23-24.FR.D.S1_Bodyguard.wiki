@@ -37,7 +37,7 @@ Récompense : Un tableau récapitulant les scores + une nouvelle mission
 
 Moyen terme : 
 Objectif : Éliminer tous les ennemis de la vague
-Challenge : Élaborer une stratégie pour éliminer les ennemis
+Challenge :Préparer une défense efficace pour ralentir les ennemis de la vague
 Récompense :  Un certain nombre de points et une nouvelle vague
 
 Court terme : 
