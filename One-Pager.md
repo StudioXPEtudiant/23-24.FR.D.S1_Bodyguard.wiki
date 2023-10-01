@@ -1,18 +1,11 @@
 ## Cadrage : 
-Nom du jeu
-Bodyguard
-Genre 
-FPS
-Plateforme
-PC
-Nombre de joueurs
-1
-Réseau
-local
-Contrôles
-Clavier/Souris
-
-
+| Nom du jeu | Bodyguard
+| :--------------- |:---------------:|
+| Genre | FPS
+| Plateforme | PC
+| Nombre de joueurs | 1
+| Réseau | local
+| Contrôles | Clavier/Souris
 
 ## 3C : 
 
@@ -25,24 +18,22 @@ Une caméra à la première personne, le joueur peut faire tourner la caméra av
 ### Contrôles : 
 Décrivez ici les interactions entre la manette / clavier et le jeu. 
 
-
 ## Boucles de gameplay : 
 
 ### Long terme : 
-Objectif : Protéger son VIP
-Challenge : Bien gérer ses ressources
-Récompense : Un tableau récapitulant les scores + une nouvelle mission
+* **Objectif :** Protéger son VIP
+* **Challenge :** Bien gérer ses ressources
+* **Récompense :** Un tableau récapitulant les scores + une nouvelle mission
 
 ### Moyen terme : 
-Objectif : Éliminer tous les ennemis de la vague
-Challenge :Préparer une défense efficace pour ralentir les ennemis de la vague
-Récompense :  Un certain nombre de points et une nouvelle vague
+* **Objectif :** Éliminer tous les ennemis de la vague
+* **Challenge :** Préparer une défense efficace pour ralentir les ennemis de la vague
+* **Récompense :**  Un certain nombre de points et une nouvelle vague
 
 ### Court terme : 
-Objectif : Tuer un ennemi
-Challenge : Comprendre son pattern pour l'éliminer
-Récompense : Un certain nombre de point
-
+* **Objectif :** Tuer un ennemi
+* **Challenge :** Comprendre son pattern pour l'éliminer
+* **Récompense :** Un certain nombre de point
 
 ## Pitch : 
 Un jeu de type FPS où le but est de protéger une figure importante des différents tueur à gage missionné pour le tuer grâce à notre arsenal militaire.
