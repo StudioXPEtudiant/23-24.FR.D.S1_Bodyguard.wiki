@@ -9,10 +9,10 @@
 
 # 3C : 
 ## Character : 
-Un bodyguard qui peut se déplacer de gauche à droite et avant arrière il est capable de sauter et de faire des charges de s’accroupir pour être plus furtif ou s’allonge il est capable d’utiliser divers armes à feu
+Un **bodyguard** qui peut se **déplacer** de gauche à droite et avant arrière il est capable de **sauter** et de faire des **charges** de **s’accroupir** pour être plus furtif ou de **s’allonger** il est aussi capable d’utiliser divers **armes à feu**
 
 ## Caméra :
-Une caméra à la première personne, le joueur peut faire tourner la caméra avec les mouvements de la souris.
+Une **caméra à la première personne**, le joueur peut faire tourner la caméra avec les mouvements de la souris.
 
 ## Contrôles : 
 Décrivez ici les interactions entre la manette / clavier et le jeu. 
