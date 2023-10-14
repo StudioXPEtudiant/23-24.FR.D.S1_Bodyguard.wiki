@@ -15,7 +15,7 @@ Un **bodyguard** qui peut se **déplacer** de gauche à droite et avant arrière
 Une **caméra à la première personne**, le joueur peut faire tourner la caméra avec les mouvements de la souris.
 
 ## Contrôles : 
-Décrivez ici les interactions entre la manette / clavier et le jeu. 
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/Controller_Schema.svg)
 
 # Boucles de gameplay : 
 ## Long terme : 
