@@ -14,4 +14,4 @@
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/References/PAYDAY.jpg)
 
 # [Rainbow Six Siege](https://fr.wikipedia.org/wiki/Tom_Clancy's_Rainbow_Six_Siege)
-![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/References/Rainbox_Six_Siege.jpg)
+![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/References/Rainbow_Six_Siege.jpg)
