@@ -1,7 +1,7 @@
 # [BioShock 2](https://store.steampowered.com/app/8850/BioShock_2/?l=french)
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/References/BioShock.jpg)
 
-# [DOOM](https://store.steampowered.com/app/379720/DOOM/?l=french)
+# [Doom](https://store.steampowered.com/app/379720/DOOM/?l=french)
 ![](https://github.com/StudioXPEtudiant/23-24.FR.D.S1_Bodyguard/blob/Theo/!DOCUMENTATIONS/Images/References/DOOM.jpg)
 
 # [Hitman](https://store.steampowered.com/app/1659040/HITMAN_3/)
